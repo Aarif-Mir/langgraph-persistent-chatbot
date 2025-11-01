@@ -1,0 +1,9 @@
+langgraph
+langchain
+dotenv
+streamlit
+langchain_community
+ddgs
+langchain_google_genai   # if you want to use google genai then install this
+langchain_groq   # if you want to use groq then install this
+langgraph-checkpoint-sqlite
